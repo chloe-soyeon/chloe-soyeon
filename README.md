@@ -8,7 +8,7 @@
 - 📚 **Strong Business Acumen in Procurement, Logistics, and SCM**
 - 🌎 **Proficient in English (Fluent in Business & Technical Communication)**
 - 🏆 **Awards & Publications**
-  - 🏅 **전라남도 🚀 Soyeon Kim | Developer & Data Analyst 🌍📊
+  
 
 ---
 
