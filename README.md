@@ -8,6 +8,8 @@
 - 📚 **Strong Business Acumen in Procurement, Logistics, and SCM**
 - 🌎 **Proficient in English (Fluent in Business & Technical Communication)**
 - 🏆 **Awards & Publications**
+  - 📜 **논문: Gradient-driven Joint Selection for Efficient Skeleton Action Recognition** (*한국정보처리학회 학술대회 발표*)
+  - 🏅 **2025년 새싹해커톤 대상 - 서울시장상** (*CueCode*)
   - 🏅 **2025년 전라남도 공공ᆞ빅데이터 활용 아이디어 공모전 장려상** (*전남와따 프로젝트*)
   - 🏅 **2024년 한이음 ICT 공모전 입선** (*아이두 프로젝트*)
   - 🎯 **DreamHigh 프로젝트** (*다문화 가정 학생을 위한 대학 지원 서비스*)
