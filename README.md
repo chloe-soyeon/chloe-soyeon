@@ -9,11 +9,10 @@
 - 🌎 **Proficient in English (Fluent in Business & Technical Communication)**
 - 🏆 **Awards & Publications**
   - 📜 **논문: Gradient-driven Joint Selection for Efficient Skeleton Action Recognition** (*한국정보처리학회 학술대회 발표*)
-  - 🏅 **2025년 새싹해커톤 대상 - 서울시장상** (*CueCode*)
-  - 🏅 **2025년 전라남도 공공ᆞ빅데이터 활용 아이디어 공모전 장려상** (*전남와따 프로젝트*)
-  - 🏅 **2024년 한이음 ICT 공모전 입선** (*아이두 프로젝트*)
-  - 🎯 **DreamHigh 프로젝트** (*다문화 가정 학생을 위한 대학 지원 서비스*)
-  - 📜 **논문: 아동 발달 상태 측정을 위한 독서 에듀테크 플랫폼 연구** (*한국정보처리학회 학술대회 발표*)
+  - 🏅 **2025년 새싹해커톤 대상 - 서울시장상** 
+  - 🏅 **2025년 전라남도 공공ᆞ빅데이터 활용 아이디어 공모전 장려상** 
+  - 🏅 **2024년 한이음 ICT 공모전 입선** 
+  - 📜 **논문: 아동 발달 상태 측정을 위한 독서 에듀테크 플랫폼 연구** 
 - 🎯 **Completed K-PaaS Specialist Course**
 - 📊 **Developing AI-powered investment & data analytics platforms using Upbit, Korea Investment API, Bank Of Korea API**
 
